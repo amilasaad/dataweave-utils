@@ -74,7 +74,7 @@ Add the dependency to your Mule application's `pom.xml`.
     <version>0.0.1</version>
     <classifier>dw-library</classifier>
 </dependency>
-
+```
 ---
 
 # 📄 License
