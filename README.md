@@ -42,7 +42,7 @@ DataWeave Utilities currently provides reusable modules for validation and sensi
 
 ---
 
-## Validation Utilities (`dw::Validation`)
+## Validation Utilities (`utilities::Validation`)
 
 | Function | Description |
 |----------|-------------|
@@ -51,7 +51,7 @@ DataWeave Utilities currently provides reusable modules for validation and sensi
 
 ---
 
-## Masking Utilities (`dw::Mask`)
+## Masking Utilities (`utilities::Mask`)
 
 | Function | Description |
 |----------|-------------|
@@ -74,3 +74,19 @@ Add the dependency to your Mule application's `pom.xml`.
     <version>0.0.1</version>
     <classifier>dw-library</classifier>
 </dependency>
+
+---
+
+# 📄 License
+
+This project is licensed under the **MIT License**.
+
+See the [LICENSE](https://opensource.org/licenses/MIT) file for details.
+
+---
+
+# ⭐ Support the Project
+
+If this library helps improve your MuleSoft or DataWeave development workflow, consider giving it a ⭐ on GitHub.
+
+Your support helps other developers discover the project and encourages the continued development of new DataWeave utilities.
