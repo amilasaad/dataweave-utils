@@ -29,23 +29,10 @@ The goal is to help MuleSoft developers write cleaner, more consistent, and main
 
 - Email validation
 - UUID validation
-- String validation helpers
-- Object field validation
-- Data quality validation support
 
 ## 🔐 Security Utilities
 
 - Sensitive data masking
-- Payload sanitization
-- Recursive field masking
-
-## 📦 Data Processing Utilities
-
-- Object manipulation
-- Array processing
-- String transformations
-- JSON helpers
-- Data normalization
 
 ---
 
