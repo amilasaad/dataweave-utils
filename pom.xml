@@ -5,14 +5,16 @@
 
   <groupId>io.github.amilasaad</groupId>
   <artifactId>dataweave-utils</artifactId>
-  <version>0.0.1</version>
+  <version>1.1.0</version>
   <packaging>jar</packaging>
 
   <name>DataWeave Utilities</name>
 
   <description>
     A robust, reusable DataWeave 2.x utility library containing helper modules for object/array manipulation, string processing, date formatting, data validation, PII masking, and common enterprise integration patterns.
-</description>
+  </description>
+
+  <url>https://github.com/amilasaad/dataweave-utils</url>
 
   <distributionManagement>
     <repository>
@@ -42,9 +44,9 @@
   </developers>
 
   <scm>
-    <connection>scm:git:git://github.com/amilasaad/dw-mask-library.git</connection>
-    <developerConnection>scm:git:ssh://github.com:amilasaad/dw-mask-library.git</developerConnection>
-    <url>https://github.com/amilasaad/dw-mask-library/tree/main</url>
+    <connection>scm:git:git://github.com/amilasaad/dataweave-utils.git</connection>
+    <developerConnection>scm:git:ssh://github.com:amilasaad/dataweave-utils.git</developerConnection>
+    <url>https://github.com/amilasaad/dataweave-utils/tree/main</url>
   </scm>
 
   <properties>
@@ -106,6 +108,9 @@
       <resource>
         <directory>src/main/dw</directory>
       </resource>
+      <resource>
+        <directory>src/main/resources</directory>
+      </resource>
     </resources>
     <testResources>
       <testResource>
@@ -121,7 +126,7 @@
         <configuration>
           <docs>
             <homePage>${project.basedir}/README.md</homePage>
-            <favicon>${project.basedir}/src/main/resources/favicon/dw-mask-library-logo.png</favicon>
+            <favicon>${project.basedir}/src/main/resources/favicon/dataweave-utils.png</favicon>
           </docs>
           <cryptoTaintAnalysisSettings>
             <enabled>true</enabled>

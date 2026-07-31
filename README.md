@@ -71,8 +71,7 @@ Add the dependency to your Mule application's `pom.xml`.
 <dependency>
     <groupId>io.github.amilasaad</groupId>
     <artifactId>dataweave-utils</artifactId>
-    <version>0.0.1</version>
-    <classifier>dw-library</classifier>
+    <version>1.0.0</version>
 </dependency>
 ```
 ---
