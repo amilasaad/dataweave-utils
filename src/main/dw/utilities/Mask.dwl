@@ -2,7 +2,7 @@
 import repeat from dw::core::Strings
 
 /**
-* Masks the last $N$ characters of a string while keeping the leading characters visible.
+* Masks the last N characters of a string while keeping the leading characters visible.
 *
 * * @param value The input string to mask.
 * * @param mask Number of characters to mask at the end. Defaults to `4`.
@@ -18,7 +18,7 @@ import repeat from dw::core::Strings
 * [source, DataWeave,linenums]
 * ----
 * %dw 2.0
-* import maskLast from dw::Mask
+* import maskLast from utilities::Mask
 * ---
 * maskLast("1234567890")
 * ----
@@ -53,7 +53,7 @@ fun maskLast(value: String, mask: Number = 4, maskChar: String = "*") =
 * [source, DataWeave,linenums]
 * ----
 * %dw 2.0
-* import maskFirst from dw::Mask
+* import maskFirst from utilities::Mask
 * ---
 * maskFirst("1234567890")
 * ----
@@ -89,7 +89,7 @@ fun maskFirst(value: String, mask: Number = 4, maskChar: String = "*") =
 * [source, DataWeave,linenums]
 * ----
 * %dw 2.0
-* import maskMid from dw::Mask
+* import maskMid from utilities::Mask
 * ---
 * maskMid("1234567890")
 * ----
@@ -132,7 +132,7 @@ fun maskMid(
 * [source, DataWeave,linenums]
 * ----
 * %dw 2.0
-* import maskCustom from dw::Mask
+* import maskCustom from utilities::Mask
 * ---
 * maskCustom("1234567890", 2, 4)
 * ----
@@ -185,8 +185,8 @@ fun maskCustom(
 * [source, DataWeave,linenums]
 * ----
 * %dw 2.0
+* import maskNestedPayload from utilities::Mask
 * output application/json
-* import maskNestedPayload from dw::util::Mask
 *
 * var sensitiveKeys = ["ssn", "creditCard"]
 * var payload = {
