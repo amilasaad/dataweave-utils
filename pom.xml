@@ -14,7 +14,7 @@
     A robust, reusable DataWeave 2.x utility library containing helper modules for object/array manipulation, string processing, date formatting, data validation, PII masking, and common enterprise integration patterns.
   </description>
 
-  <url>https://github.com/amilasaad/dataweave-utils</url>
+  <url>https://dataweave-utilities.vercel.app</url>
 
   <distributionManagement>
     <repository>

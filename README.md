@@ -6,6 +6,9 @@
 
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.amilasaad/dataweave-utils.svg?label=Maven%20Central)](https://central.sonatype.com/artifact/io.github.amilasaad/dataweave-utils)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Docs](https://img.shields.io/badge/docs-dataweave--utilities.vercel.app-ff6a1a.svg)](https://dataweave-utilities.vercel.app)
+
+📖 **Documentation:** browse every function with signatures, parameters and examples at **[dataweave-utilities.vercel.app](https://dataweave-utilities.vercel.app)**.
 
 A lightweight, reusable **DataWeave 2.x utility library** designed to simplify common transformation, validation, and data processing tasks in MuleSoft applications.
 
