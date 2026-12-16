@@ -204,6 +204,7 @@
               <goal>sign</goal>
             </goals>
             <configuration>
+              <keyname>AC265A9725AE6ED9</keyname>
               <gpgArguments>
                 <arg>--pinentry-mode</arg>
                 <arg>loopback</arg>
