@@ -231,7 +231,7 @@ Add the dependency to your Mule application's `pom.xml`.
 <dependency>
     <groupId>io.github.amilasaad</groupId>
     <artifactId>dataweave-utils</artifactId>
-    <version>1.0.0</version>
+    <version>1.1.0</version>
 </dependency>
 ```
 ---
